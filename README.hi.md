@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-aqua-input-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-aqua-input-check-hero-en-light.webp" width="100%" alt="dsh-aqua-input-check: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर जलकृषि आदान रजिस्टर जिसमें तालाब और जाति के खाने खाली हैं और लिखी हुई 30 दिन की प्रतीक्षा-अवधि की तुलना उपयोग के 19 दिन बाद की कटाई से होती है; नीचे AQ-001 और AQ-004 के अंतर-कार्ड और रिपोर्ट पंक्ति — निर्णय समीक्षक के पास रहता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-hero-en-light.webp" width="100%" alt="dsh-aqua-input-check: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर जलकृषि आदान रजिस्टर जिसमें तालाब और जाति के खाने खाली हैं और लिखी हुई 30 दिन की प्रतीक्षा-अवधि की तुलना उपयोग के 19 दिन बाद की कटाई से होती है; नीचे AQ-001 और AQ-004 के अंतर-कार्ड और रिपोर्ट पंक्ति — निर्णय समीक्षक के पास रहता है">
 </picture>
 
 # dsh-aqua-input-check
@@ -47,11 +47,11 @@ dsh plugin --profile <name> add dsh-aqua-input-check
 - **आपको क्या मिलता है**: «कौन-सी पंक्ति, कौन-सा कॉलम, क्या कमी है, कैसे सुधारें» की सूची; जो जाँच चल नहीं पाई वह `skipped` में कारण सहित दर्ज होती है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-aqua-input-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-aqua-input-check-flow-v5-light.svg" width="100%" alt="dsh-aqua-input-check की संरचना: सात नियम (AQ-001..AQ-007) पंक्तियों में और रजिस्टर के कॉलम-समूह स्तंभों में — भरा हुआ बिंदु दिखाता है कि नियम उस कॉलम को पढ़ता है, और AQ-006 खोखला है क्योंकि उसकी शब्दावली खाली आती है। मैट्रिक्स से दो चैनल निकलते हैं — issues[] पंक्ति और कॉलम से स्थित, और skipped[] कारणों के साथ — और समीक्षक तक पहुँचते हैं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-flow-v5-light.svg" width="100%" alt="dsh-aqua-input-check की संरचना: सात नियम (AQ-001..AQ-007) पंक्तियों में और रजिस्टर के कॉलम-समूह स्तंभों में — भरा हुआ बिंदु दिखाता है कि नियम उस कॉलम को पढ़ता है, और AQ-006 खोखला है क्योंकि उसकी शब्दावली खाली आती है। मैट्रिक्स से दो चैनल निकलते हैं — issues[] पंक्ति और कॉलम से स्थित, और skipped[] कारणों के साथ — और समीक्षक तक पहुँचते हैं">
 </picture>
 
-![dsh-aqua-input-check का असली टर्मिनल रन](docs/assets/dsh-aqua-input-check-demo.gif)
+![dsh-aqua-input-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

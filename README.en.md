@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-aqua-input-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-aqua-input-check-hero-en-light.webp" width="100%" alt="dsh-aqua-input-check: the plugin name and its value lines on the left; on the right an aquaculture input register whose pond and species cells are blank and whose stated 30-day withdrawal period is compared with a harvest 19 days after use, then the AQ-001 and AQ-004 finding cards and the report line — the verdict stays with the reviewer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-hero-en-light.webp" width="100%" alt="dsh-aqua-input-check: the plugin name and its value lines on the left; on the right an aquaculture input register whose pond and species cells are blank and whose stated 30-day withdrawal period is compared with a harvest 19 days after use, then the AQ-001 and AQ-004 finding cards and the report line — the verdict stays with the reviewer">
 </picture>
 
 # dsh-aqua-input-check
@@ -47,8 +47,8 @@ It does not decide whether farming practice is compliant, whether the product is
 - **What you get back**: a list of "which row, which column, what is missing, how to fix it"; every check that could not run is listed in `skipped` with its reason.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-aqua-input-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-aqua-input-check-flow-v5-light.svg" width="100%" alt="dsh-aqua-input-check structure: a matrix with the seven rules (AQ-001..AQ-007) as rows and the register's field groups as columns; a filled dot means the rule reads that column, and AQ-006 is hollow because its vocabulary ships empty. Two channels leave the matrix — issues[] located by row and column, and skipped[] with reasons — and feed the reviewer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-flow-v5-light.svg" width="100%" alt="dsh-aqua-input-check structure: a matrix with the seven rules (AQ-001..AQ-007) as rows and the register's field groups as columns; a filled dot means the rule reads that column, and AQ-006 is hollow because its vocabulary ships empty. Two channels leave the matrix — issues[] located by row and column, and skipped[] with reasons — and feed the reviewer">
 </picture>
 
 ## Three-step setup
@@ -124,7 +124,7 @@ Every PerryLink plugin is listed in the built-in DSH Desktop market: **Market �
 
 ### Examples
 
-![dsh-aqua-input-check: real terminal run](docs/assets/dsh-aqua-input-check-demo.gif)
+![dsh-aqua-input-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

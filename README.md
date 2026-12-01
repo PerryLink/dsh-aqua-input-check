@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-aqua-input-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-aqua-input-check-hero-zh-light.webp" width="100%" alt="dsh-aqua-input-check 配图：左列是插件名与价值句；右侧是一份水产养殖投入品记录——塘口与品种空着、休药期写着 30 天而起捕日只隔了 19 天，下方是 AQ-001 与 AQ-004 两张差异卡与报告行：2 条差异、2 条未执行，结论留给审核人">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-hero-zh-light.webp" width="100%" alt="dsh-aqua-input-check 配图：左列是插件名与价值句；右侧是一份水产养殖投入品记录——塘口与品种空着、休药期写着 30 天而起捕日只隔了 19 天，下方是 AQ-001 与 AQ-004 两张差异卡与报告行：2 条差异、2 条未执行，结论留给审核人">
 </picture>
 
 # dsh-aqua-input-check
@@ -38,7 +38,7 @@ dsh plugin --profile <name> add dsh-aqua-input-check
 
 ## 它是什么
 
-![dsh-aqua-input-check 真实终端运行](docs/assets/dsh-aqua-input-check-demo.gif)
+![dsh-aqua-input-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -51,8 +51,8 @@ dsh plugin --profile <name> add dsh-aqua-input-check
 - **它交什么**：一份「哪一行、哪一栏、差什么、怎么补」的清单；没能执行的检查逐条列入 `skipped` 并写明原因。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-aqua-input-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-aqua-input-check-flow-v5-light.svg" width="100%" alt="dsh-aqua-input-check 结构图：七条规则（AQ-001..AQ-007）为行、登记表的栏为列的矩阵，圆点表示该条规则读这一栏；右侧两条通道 issues[] 与 skipped[] 汇到审核人，结论不在报告里">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-flow-v5-light.svg" width="100%" alt="dsh-aqua-input-check 结构图：七条规则（AQ-001..AQ-007）为行、登记表的栏为列的矩阵，圆点表示该条规则读这一栏；右侧两条通道 issues[] 与 skipped[] 汇到审核人，结论不在报告里">
 </picture>
 
 ## 三步上手

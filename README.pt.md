@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-aqua-input-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-aqua-input-check-hero-en-light.webp" width="100%" alt="dsh-aqua-input-check: o nome e as frases de valor à esquerda; à direita, um registo de insumos de aquicultura com as células de tanque e espécie em branco e um período de retirada declarado de 30 dias face a uma colheita 19 dias após a utilização; abaixo, os cartões AQ-001 e AQ-004 e a linha do relatório — o veredito fica com o revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-hero-en-light.webp" width="100%" alt="dsh-aqua-input-check: o nome e as frases de valor à esquerda; à direita, um registo de insumos de aquicultura com as células de tanque e espécie em branco e um período de retirada declarado de 30 dias face a uma colheita 19 dias após a utilização; abaixo, os cartões AQ-001 e AQ-004 e a linha do relatório — o veredito fica com o revisor">
 </picture>
 
 # dsh-aqua-input-check
@@ -47,11 +47,11 @@ Não decide se a prática de cultivo está em conformidade, se o produto é segu
 - **O que recebe de volta**: uma lista de «que linha, que coluna, o que falta, como corrigir»; cada verificação que não pôde ser executada aparece em `skipped` com o seu motivo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-aqua-input-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-aqua-input-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-aqua-input-check: uma matriz com as sete regras (AQ-001..AQ-007) como linhas e os grupos de colunas do registo como colunas; um ponto preenchido indica que a regra lê essa coluna, e AQ-006 aparece vazado porque o seu vocabulário vem vazio. Dois canais saem da matriz — issues[] localizado por linha e coluna, e skipped[] com motivos — e chegam ao revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-aqua-input-check: uma matriz com as sete regras (AQ-001..AQ-007) como linhas e os grupos de colunas do registo como colunas; um ponto preenchido indica que a regra lê essa coluna, e AQ-006 aparece vazado porque o seu vocabulário vem vazio. Dois canais saem da matriz — issues[] localizado por linha e coluna, e skipped[] com motivos — e chegam ao revisor">
 </picture>
 
-![dsh-aqua-input-check: execução real de terminal](docs/assets/dsh-aqua-input-check-demo.gif)
+![dsh-aqua-input-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 
