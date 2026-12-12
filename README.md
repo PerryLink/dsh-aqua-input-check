@@ -11,7 +11,7 @@
 
 面向 DeepSeek Harness 的数据型核查插件：读取一份投入品记录（养殖场表头加每条记录一行），按随包的版本化规则包（AQ-001..AQ-007）逐条核对，只列材料内部能指认的差异，不判合规、不认定责任。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-alpha.1`（2026-12-12）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
