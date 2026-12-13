@@ -55,9 +55,9 @@ dsh plugin --profile <name> add dsh-aqua-input-check
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-flow-v5-light.svg" width="100%" alt="dsh-aqua-input-check की संरचना: सात नियम (AQ-001..AQ-007) पंक्तियों में और रजिस्टर के कॉलम-समूह स्तंभों में — भरा हुआ बिंदु दिखाता है कि नियम उस कॉलम को पढ़ता है, और AQ-006 खोखला है क्योंकि उसकी शब्दावली खाली आती है। मैट्रिक्स से दो चैनल निकलते हैं — issues[] पंक्ति और कॉलम से स्थित, और skipped[] कारणों के साथ — और समीक्षक तक पहुँचते हैं">
 </picture>
 
-![dsh-aqua-input-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-demo.gif)
+![dsh-aqua-input-check का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 

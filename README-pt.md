@@ -55,9 +55,9 @@ Não decide se a prática de cultivo está em conformidade, se o produto é segu
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-aqua-input-check: uma matriz com as sete regras (AQ-001..AQ-007) como linhas e os grupos de colunas do registo como colunas; um ponto preenchido indica que a regra lê essa coluna, e AQ-006 aparece vazado porque o seu vocabulário vem vazio. Dois canais saem da matriz — issues[] localizado por linha e coluna, e skipped[] com motivos — e chegam ao revisor">
 </picture>
 
-![dsh-aqua-input-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-demo.gif)
+![dsh-aqua-input-check: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 ## Instalação em três passos
 
