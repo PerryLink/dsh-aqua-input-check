@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-hero-en-light.webp" width="100%" alt="dsh-aqua-input-check: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर जलकृषि आदान रजिस्टर जिसमें तालाब और जाति के खाने खाली हैं और लिखी हुई 30 दिन की प्रतीक्षा-अवधि की तुलना उपयोग के 19 दिन बाद की कटाई से होती है; नीचे AQ-001 और AQ-004 के अंतर-कार्ड और रिपोर्ट पंक्ति — निर्णय समीक्षक के पास रहता है">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-aqua-input-check/main/docs/assets/dsh-aqua-input-check-tool-card-2026-12-13.png" width="100%" alt="dsh-aqua-input-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में aqua_input_check कॉल खुला हुआ, इनपुट आर्ग्युमेंट और आउटपुट जाँच रिपोर्ट के साथ">
 </picture>
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>aqua_input_check</code> टूल-परिणाम का Web UI रेंडर — इनपुट में सामग्री फ़ाइल का पथ, आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-aqua-input-check
 
@@ -330,7 +331,7 @@ node samples/quickstart/run.mjs --json
 # => {"tool":"aqua_input_check","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":2}
 ```
 
-नमूना इनपुट `samples/quickstart/input/` में, अपेक्षित आउटपुट `samples/quickstart/expected/result.json` में, और स्क्रीनशॉट `docs/assets/quickstart.png` में है। README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप में बनती हैं (hero बैनर के लिए Pillow, संरचना चित्र के लिए हाथ से लिखा SVG) और स्क्रिप्ट दोबारा चलाई जा सकती है; पुराना एकल-स्किन फ़्लो चित्र और डेमो छवियाँ बाहरी लिंक के लिए `docs/assets/` में बनी रहती हैं, जबकि README केवल नए hero और flow-v5 संरचना चित्रों को संदर्भित करते हैं, दोनों हल्के और गहरे रूप में।
+नमूना इनपुट `samples/quickstart/input/` में, अपेक्षित आउटपुट `samples/quickstart/expected/result.json` में, और स्क्रीनशॉट `docs/assets/quickstart.png` में है। संरचना चित्र अभी भी [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप से बनता है (हाथ से लिखा SVG, हल्का/गहरा, दोबारा चलाया जा सकता है); hero अब एक **वास्तविक स्क्रीनशॉट** है — `docs/assets/dsh-aqua-input-check-tool-card-2026-12-13.png` — जिसे DSH v0.3.0-rc.1 Web UI द्वारा वास्तविक टूल-आउटपुट वाले सत्र को रेंडर करने के बाद Playwright से लिया गया; सत्र `00-live/fleet-2026-12-13/assets/toolview-capture/` की पाइपलाइन ने अलग `DSH_HOME` में बनाया। पुराना बैनर, फ़्लो चित्र और डेमो छवियाँ `docs/assets/` में बाहरी लिंक के लिए बनी रहती हैं।
 
 Topics: `deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `aqua`, `input`
 

@@ -1,6 +1,6 @@
 {
   "name": "dsh-aqua-input-check",
-  "version": "0.2.24",
+  "version": "0.2.25",
   "description": "水产养殖投入品记录核对（按投入品用量、休药期与起捕间隔核对记录自洽，仅提示差异，不作出定性结论）",
   "type": "module",
   "main": "lib/index.mjs",
@@ -28,7 +28,8 @@
     "SECURITY.md",
     "docs/assets/quickstart.png",
     "samples",
-    "TROUBLESHOOTING.md"
+    "TROUBLESHOOTING.md",
+    "docs/assets/dsh-aqua-input-check-tool-card-2026-12-13.png"
   ],
   "scripts": {
     "check": "pnpm run typecheck && pnpm test && pnpm run check:citations && pnpm run check:readmes && pnpm run verify:self-contained && pnpm run check:lockfile",

@@ -16,5 +16,45 @@
     "gifSeconds": 4
   },
   "illustrative": true,
-  "illustrativeNote": "Images are illustrative mockups rendered from real command output, not screenshots."
+  "illustrativeNote": "Images under docs/assets labelled illustrative are mockups rendered from real command output. The hero image is now a REAL tool-result-card screenshot captured by the toolview pipeline (00-live/fleet-2026-12-13/assets/toolview-capture/README.md): a fixture session built from the tool's real output, rendered by the live DSH v0.3.0-rc.1 Web UI and captured with Playwright.",
+  "realCaptures": [
+    {
+      "path": "docs/assets/dsh-aqua-input-check-tool-card-2026-12-13.png",
+      "kind": "tool-result-card",
+      "real": true,
+      "illustrative": false,
+      "dsh_version": "dsh-v0.3.0-rc.1",
+      "captured_at": "2026-12-13T11:32:00Z",
+      "viewport": "1440x900",
+      "browser": "Chromium headless 149.0.7827.55 via Playwright 1.61.1 (--no-sandbox)",
+      "session_id": "toolview-aqua-20261213",
+      "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures/toolview-aqua-20261213/session.v4.jsonl",
+      "tool": "aqua_input_check",
+      "spec_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures/toolview-aqua-20261213/spec.json",
+      "session_builder": "00-live/fleet-2026-12-13/assets/toolview-capture/make-session.mjs (validate via shipped v4 reader restoreReleasedV4Artifact, then write session.v4.jsonl under an isolated DSH_HOME)",
+      "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node capture-real.mjs <token-url-file> toolview-aqua-20261213 aqua_input_check docs/assets/dsh-aqua-input-check-tool-card-2026-12-13.png capture-facts.json",
+      "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+      "selectors": {
+        "tool_card": "[data-tool=\"aqua_input_check\"]",
+        "card_state_ok": "[data-tool=\"aqua_input_check\"][data-state=\"ok\"]",
+        "expand_turn_process": "button[data-turn-process]",
+        "expand_tool_group": "button[data-process-activity=\"tools\"]",
+        "expand_card": "[data-tool=\"aqua_input_check\"] [data-disclosure-row]"
+      },
+      "assertions": [
+        "locator([data-tool=\"aqua_input_check\"]) count == 1",
+        "card data-state == \"ok\"",
+        "card innerText contains \"aqua_input_check\"",
+        "card output section rendered from the tool render() text",
+        "output contains \"# dsh-aqua-input-check 检查结果\"",
+        "output contains \"## 差异明细\" and \"### warn（1 条）\"",
+        "output contains \"统计：错误 0 · 提示 1 · 参考 0\""
+      ],
+      "image_sha256": "19579bc40ebda50e467a5a3c636b4d36dc2a2f7b505a258af376db0152402c98",
+      "image_bytes": 88989,
+      "alt": "dsh-aqua-input-check real tool-result card: the aqua_input_check call expanded in the DeepSeek Harness Web UI",
+      "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the aqua_input_check tool result from a fixture session built with the tool's real output (31-test checker; 1 warn, 2 skipped). Not a mockup."
+    }
+  ],
+  "heroRealCapture": "docs/assets/dsh-aqua-input-check-tool-card-2026-12-13.png"
 }
