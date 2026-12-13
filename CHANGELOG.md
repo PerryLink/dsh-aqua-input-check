@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Docs: add the standard `current version` line right after the H1 in all five READMEs (`0.2.25`, matching `package.json`); remove 6 duplicate `DeepSeek Harness.` verification-stamp leftovers, keeping the single `dsh-v0.3.0-rc.1` (2026-12-12) line per README.
+
 ## [0.2.25] - 2026-12-13
 
 ### Changed

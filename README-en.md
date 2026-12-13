@@ -8,6 +8,8 @@
 
 # dsh-aqua-input-check
 
+Current version `0.2.25`.
+
 **Check an aquaculture input register for completeness and withdrawal-period date arithmetic — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.**
 
 A data-only checker plugin for DeepSeek Harness: it reads one input register (the farm header plus one row per record), applies the versioned rule pack it ships (AQ-001..AQ-007), and lists only the differences it can point to inside the material — never a compliance verdict, never a liability finding.

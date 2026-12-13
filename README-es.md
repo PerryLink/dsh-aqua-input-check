@@ -8,13 +8,11 @@
 
 # dsh-aqua-input-check
 
+Versión actual `0.2.25`.
+
 **Comprueba la completitud de un registro de insumos de acuicultura y la aritmética de fechas del periodo de retiro: obtienes una lista de qué fila, qué columna y qué falta; el veredicto queda en manos del revisor.**
 
 Un plugin verificador de solo datos para DeepSeek Harness: lee un registro de insumos (la cabecera de la granja más una fila por registro), aplica el paquete de reglas versionado que incluye (AQ-001..AQ-007) y solo enumera las diferencias que puede señalar dentro del material — nunca un veredicto de cumplimiento, nunca una atribución de responsabilidad.
-
-Última verificación: DeepSeek Harness.
-
-Última verificación: DeepSeek Harness.
 
 Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
