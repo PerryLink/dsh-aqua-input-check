@@ -8,6 +8,12 @@
 
 ## [Unreleased]
 
+## [0.2.23] - 2026-12-13
+
+### Changed
+
+- Docs: add the explicit "what it does not do" boundary section (five languages). No code change.
+
 ## [0.2.22] - 2026-12-13
 
 ### Changed

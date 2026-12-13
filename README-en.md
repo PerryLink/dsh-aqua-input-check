@@ -278,6 +278,14 @@ The tool works in both `native` and `ptc` modes; for batch work (a season of rec
 - **`check` reports `manifest-peers` as failed.** The static checker compares against a hard-coded peer range that predates the 0.2 line. The runtime enforces peer compatibility at install time, so the declared range is the correct one; this is a known upstream issue in `dsh-plugin-dev`.
 - **Times look shifted.** All arithmetic is wall-clock on the input strings, with no timezone conversion.
 
+## What it does not do
+
+- **It does not issue a compliance, legal, or audit verdict.** The report lists only the discrepancies it can point to line by line inside the material, with their stated basis. It does not decide whether the farming process is compliant, whether the produce is safe to eat, or whether the medication was appropriate, and it does not decide whether a penalty should follow. The conclusion stays with the reviewer.
+- **It does not use the network, call a model, or upload material.** All checking runs locally against the bundled rule pack, and it reads nothing beyond the input you point it at.
+- **It does not modify the source material.** Input is treated as read-only: no writing back, no renaming, no deletion, and no edit to any column of your original table.
+- **It covers only declared clauses and configured thresholds.** Anything the rule pack does not state is out of scope; a rule whose configuration is missing, whose fields are missing, or that is disabled goes into `skipped` with a stated reason instead of being treated as a pass.
+- **It accepts JSON or YAML ledgers only.** It does not parse Excel workbooks, PDFs, or scanned images, and it does no OCR — convert such material to JSON or YAML first.
+
 ## Compatibility
 
 | Surface | Status |
