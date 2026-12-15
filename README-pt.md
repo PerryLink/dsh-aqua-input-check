@@ -167,6 +167,8 @@ Saída:
 | O tipo de insumo que usamos não está na lista e nada é reportado. | `AQ-006` reporta `skipped` porque o pacote não traz qualquer vocabulário de tipos de insumo: `values` está vazio até você o configurar. Depois de configurado, a regra verifica que o `inputType` registado é um dos seus valores. Não julga se esse insumo pode ser legalmente utilizado: isso exige a lista de medicamentos proibidos e o número de aprovação do produto. |
 | O mesmo número de lote aparece em duas linhas. | `AQ-007` reporta a repetição e indica as duas linhas. Compara ignorando os espaços em branco; vários registos de insumo para um mesmo lote são normais desde que partilhem o número de lote: não reutilize para isso a coluna do número de linha. Sem coluna de número de lote, reporta que não pôde ser executada em vez de passar em silêncio. |
 
+- **Os relatórios trazem avisos de leitura** — a saída da ferramenta inclui também um campo `warnings` (na vista e em `reportJson`) com avisos não fatais ao ler o material (colunas desconhecidas, datas/horas ilegíveis, campos em falta, etc.); é um vetor vazio quando não há avisos.
+
 ## Normas que segue
 
 | Documento | Número | Regras que o citam |
@@ -293,7 +295,7 @@ A ferramenta funciona nos modos `native` e `ptc`; para trabalho em lote (uma tem
 
 | Superfície | Estado |
 |---|---|
-| Harness | Faixa de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificada para aceitar tanto `0.2.0-rc.2` quanto `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.3.0` e o host o aplica desde 0.2.1 |
+| Harness | Faixa de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificada para aceitar tanto `0.2.0-rc.2` quanto `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` e o host o aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sem código nativo, sem rede, sem chamada ao modelo) |
 | Modo de ferramenta | Funciona em `native` e `ptc`; para um diretório inteiro use `ptc` |

@@ -167,6 +167,8 @@ Salida:
 | El tipo de insumo que usamos no está en la lista y no se informa de nada. | `AQ-006` informa de `skipped` porque el paquete no trae ningún vocabulario de tipos de insumo: `values` está vacío hasta que usted lo configure. Una vez configurado, la regla comprueba que el `inputType` guardado sea uno de sus valores. No juzga si ese insumo puede usarse legalmente: eso exige la lista de fármacos prohibidos y el número de aprobación del producto. |
 | El mismo número de lote aparece en dos filas. | `AQ-007` informa de la repetición e indica las dos filas. Compara ignorando los espacios en blanco; varias entradas de insumo para un mismo lote son normales siempre que compartan el número de lote: no reutilice para ello la columna del número de fila. Si no hay columna de número de lote, informa de que no pudo ejecutarse en lugar de pasar en silencio. |
 
+- **Los informes incluyen avisos de lectura** — la salida de la herramienta también trae un campo `warnings` (en la vista y en `reportJson`) con avisos no fatales al leer el material (columnas desconocidas, fechas y horas ilegibles, campos ausentes, etc.); es un arreglo vacío si no hay ninguno.
+
 ## Normas que sigue
 
 | Documento | Número | Reglas que lo citan |
@@ -293,7 +295,7 @@ La herramienta funciona en los modos `native` y `ptc`; para trabajo por lotes (u
 
 | Superficie | Estado |
 |---|---|
-| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.3.0` y el host lo aplica desde 0.2.1 |
+| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` y el host lo aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sin código nativo, sin red, sin llamada al modelo) |
 | Modo de herramienta | Funciona en `native` y `ptc`; para un directorio completo use `ptc` |
