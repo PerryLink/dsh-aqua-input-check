@@ -8,7 +8,7 @@
 
 # dsh-aqua-input-check
 
-Versão atual `0.2.25`.
+Versão atual `0.2.26`.
 
 **Verifica a completude de um registo de insumos de aquicultura e a aritmética de datas do período de retirada — obtém uma lista de que linha, que coluna e o que falta; o veredito fica com o revisor.**
 

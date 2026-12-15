@@ -8,7 +8,7 @@
 
 # dsh-aqua-input-check
 
-Current version `0.2.25`.
+Current version `0.2.26`.
 
 **Check an aquaculture input register for completeness and withdrawal-period date arithmetic — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.**
 
