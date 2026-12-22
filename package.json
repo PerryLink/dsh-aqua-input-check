@@ -1,6 +1,6 @@
 {
   "name": "dsh-aqua-input-check",
-  "version": "0.2.29",
+  "version": "0.2.30",
   "description": "水产养殖投入品记录自洽核对插件：按用量、休药期与起捕间隔逐条核对记录并标注复核差异。",
   "type": "module",
   "main": "lib/index.mjs",
