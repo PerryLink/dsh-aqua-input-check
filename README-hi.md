@@ -64,7 +64,7 @@ dsh plugin --profile <name> add dsh-aqua-input-check
 ## संगतता
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0` · Node.js `>=24.9.0 <25` · ऑफ़लाइन रीड-ओनली नियम चेकर
+DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node.js `>=24.9.0 <25` · ऑफ़लाइन रीड-ओनली नियम चेकर
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
