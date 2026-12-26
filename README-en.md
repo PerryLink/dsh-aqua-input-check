@@ -20,6 +20,13 @@ Check aquaculture input logs for field completeness and withdrawal-period date a
 dsh plugin --profile <name> add dsh-aqua-input-check
 ```
 
+### Try this first after install
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(Bundled sample: `samples/quickstart/input/AQ-001-unsafe.json`)*
+
+
 ### 2. Run with the bundled sample
 
 Ask DeepSeek Harness in chat:
