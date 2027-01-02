@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Aquaculture input check",
-    "description": "Check an aquaculture input register for completeness and withdrawal-period date arithmetic — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer."
+    "description": "Check an aquaculture input register for completeness and withdrawal-period date arithmetic — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.",
+    "detail": "docs/MARKET-en.md"
   }
 }
